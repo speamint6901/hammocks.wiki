@@ -18,3 +18,14 @@ Vagrant fileを削除して自作のVagrantfileを置く<br>
 rm -rf Vagrantfile<br>
 ファイル配布します
 
+## 内部設定
+
+vagrantにログイン<br>
+vagrant ssh<br>
+apacheのユーザー変更<br>
+
+vi /etc/httpd/conf/httpd.conf<br>
+66行目付近を修正<br>
+User apache -> User vagrant<br>
+Group apache -> Group apache<br>
+
