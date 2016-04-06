@@ -28,4 +28,8 @@ vi /etc/httpd/conf/httpd.conf<br>
 66行目付近を修正<br>
 User apache -> User vagrant<br>
 Group apache -> Group apache<br>
-
+95行目付近のコメントアウトを外して下記に変更
+ServerName localhost:80
+下の方に下記を追加または変更
+EnableMMAP off
+EnableSendfile off
