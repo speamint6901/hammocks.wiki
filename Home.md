@@ -8,8 +8,8 @@ windows : http://weblabo.oscasierra.net/install-vagrant-onto-windows/<br>
 セットアップ<br>
 
 ターミナルを起動して下記のコマンドを入力<br>
-cd /home
-mkdir vagrant
+cd /home<br>
+mkdir vagrant<br>
 su (pcのパスワード)<br>
 vagrant box add hammocks http://github.com/tommy-muehle/puppet-vagrant-boxes/releases/download/1.1.0/centos-7.0-x86_64.box<br>
 vagrant init hammocks<br>
