@@ -36,6 +36,14 @@ ServerName localhost:80<br>
 EnableMMAP off<br>
 EnableSendfile off<br>
 
+larvalをgitで落とす
+cd /vagrant/hammocks
+git init
+git remote add upstream {url}
+git clone {url}
+composer install
+composer dump-autoload
+
 シンボリックリンク作成<br>
 rm -rf /var/www/html<br>
 ln -fs /vagrant/hammocks/public /var/www/html<br>
