@@ -22,8 +22,8 @@ rm -rf Vagrantfile<br>
 
 vagrantにログイン<br>
 vagrant ssh<br>
-rootでログイン
-su  パスワード：vagrant
+rootでログイン<br>
+su  パスワード：vagrant<br>
 apacheのユーザー変更<br>
 
 vi /etc/httpd/conf/httpd.conf<br>
@@ -36,6 +36,9 @@ ServerName localhost:80<br>
 EnableMMAP off<br>
 EnableSendfile off<br>
 
-シンボリックリンク作成
-rm -rf /var/www/html
-ln -fs /vagrant/hammocks/public /var/www/html
+シンボリックリンク作成<br>
+rm -rf /var/www/html<br>
+ln -fs /vagrant/hammocks/public /var/www/html<br>
+
+ブラウザでアクセス
+http://hanmmocks.com
