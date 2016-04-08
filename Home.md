@@ -22,14 +22,20 @@ rm -rf Vagrantfile<br>
 
 vagrantにログイン<br>
 vagrant ssh<br>
+rootでログイン
+su  パスワード：vagrant
 apacheのユーザー変更<br>
 
 vi /etc/httpd/conf/httpd.conf<br>
 66行目付近を修正<br>
 User apache -> User vagrant<br>
-Group apache -> Group apache<br>
+Group apache -> Group vagrant<br>
 95行目付近のコメントアウトを外して下記に変更<br>
 ServerName localhost:80<br>
 下の方に下記を追加または変更<br>
 EnableMMAP off<br>
 EnableSendfile off<br>
+
+シンボリックリンク作成
+rm -rf /var/www/html
+ln -fs /vagrant/hammocks/public /var/www/html
